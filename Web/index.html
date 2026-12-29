@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Context Garden</title>
+    <link rel="stylesheet" href="garden.css" />
+    <script src="icons.js" defer></script>
+    <script src="insights.js" defer></script>
+    <script src="bloom.js" defer></script>
+    <script src="garden.js" defer></script>
+  </head>
+  <body>
+    <div id="drag" aria-hidden="true"></div>
+    <header id="side" aria-label="花园"></header>
+    <main id="main"><div class="loading" role="status"><img src="brand.svg" alt="">正在打开花园…</div></main>
+    <div id="popover" role="menu" aria-label="记忆操作" hidden></div>
+    <div id="overlay" hidden></div>
+    <div id="toast" role="status" hidden></div>
+    <div id="progress" hidden></div>
+  </body>
+</html>

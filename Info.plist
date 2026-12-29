@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>CFBundleDisplayName</key><string>Context Garden</string>
+<key>NSHumanReadableCopyright</key><string>Copyright © 2026 ring2236. 未经著作权人事先书面许可，禁止商用。</string>
+<key>CFBundleExecutable</key><string>Garden</string>
+<key>CFBundleIconFile</key><string>App</string>
+<key>CFBundleIdentifier</key><string>garden.context.desktop</string>
+<key>CFBundleName</key><string>Context Garden</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.5.0</string>
+<key>CFBundleVersion</key><string>6</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSDocumentsFolderUsageDescription</key><string>在你选择的目录中保存和读取个人记忆。</string>
+</dict></plist>

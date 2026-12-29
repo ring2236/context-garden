@@ -1,0 +1,44 @@
+# Local builds and tools
+.DS_Store
+build/
+cache/
+*.app/
+*.dSYM/
+App.iconset/
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+*.zip
+*.xcuserstate
+xcuserdata/
+
+# Keep private credentials and browser pairing out of the source repository.
+.env
+.env.*
+*.ini
+!Sources/config.example.ini
+*.pem
+*.p12
+*.key
+connection.json
+Inbox-*/
+NativeMessagingHosts/
+*.sqlite*
+*.db
+
+# These belong in a private vault, never in this source repository.
+.garden/
+.codex/
+vault/
+Context Garden/
+GARDEN.md
+CONTEXT.md
+记忆/
+复盘/
+state.json
+context.json
+conversations*.json
+*.jsonl
+My-Context.md

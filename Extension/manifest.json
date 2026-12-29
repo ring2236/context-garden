@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Context Garden · 对话采集",
+  "version": "1.5.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAt9+tEiQyZZyICloYuidxeXZ6KFdscy2NmRe3ZxNemNNG7ng7iqwvMnSVY828I66q5LWMnr/inJ7nwMy+NtHSTCdesFG232xdgFDaoxgOw/+B14Q6dEiL5OYYDZXhepotI2qfDiUHevU+JmuOJwpTtiBS2r4wKdCJsKb6mVkOmn/99voDAbTcctP6rxov/WVDgf9dG5rAY5d7qzxCCf/AYdJi1JJjt2Z+d6FzgXq2oXWjxCQV9hxsSlnoPMzsYxLt29awHtf12COKxKGxnniw2Lf723WkL3pXb8ijQKqFbq2QWpwjo5KMQG95NpDUebIeSoUWZa5FFstKOJv15qfP9wIDAQAB",
+  "description": "仅将单独选中的 ChatGPT 网页对话里你的发言交给本机 Context Garden。",
+  "permissions": ["nativeMessaging", "storage", "scripting"],
+  "host_permissions": ["https://chatgpt.com/*"],
+  "action": {
+    "default_title": "Context Garden",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": ["common.js", "capture.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
